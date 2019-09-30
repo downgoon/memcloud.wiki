@@ -19,6 +19,7 @@ Welcome to the memcloud wiki!
 
 
 - [ER Diagram and its mysql schema](ER-Diagram)
+- [better-arc](better-arc): 架构优化，从``mem-dns``中解耦出``mem-boss``。 @0.2.0
 
 
 
